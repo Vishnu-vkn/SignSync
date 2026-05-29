@@ -1,0 +1,172 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-1-video",
+      "description": "Video feed for the local user",
+      "imageUrl": "https://images.unsplash.com/photo-1648737966282-b193f74a1503?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjB2aWRlbyUyMGNhbGx8ZW58MHx8fHwxNzY5NDM3ODAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person video call"
+    },
+    {
+      "id": "user-2-video",
+      "description": "Video feed for the remote user",
+      "imageUrl": "https://images.unsplash.com/photo-1680878903102-92692799ef36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHZpZGVvJTIwY2FsbHxlbnwwfHx8fDE3Njk0Mzc4MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman video call"
+    },
+    {
+      "id": "asl-a",
+      "description": "ASL sign for A",
+      "imageUrl": "https://images.unsplash.com/uploads/14108632958755ac7f7f3/fe4a5cbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsZXR0ZXIlMjBBfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter A"
+    },
+    {
+      "id": "asl-b",
+      "description": "ASL sign for B",
+      "imageUrl": "https://images.unsplash.com/photo-1721492135561-733178f26f0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGV0dGVyJTIwQnxlbnwwfHx8fDE3NjkzNjM4MDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter B"
+    },
+    {
+      "id": "asl-c",
+      "description": "ASL sign for C",
+      "imageUrl": "https://images.unsplash.com/photo-1528028018421-7787621bd55d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsZXR0ZXIlMjBDfGVufDB8fHx8MTc2OTM2MzgwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter C"
+    },
+    {
+      "id": "asl-d",
+      "description": "ASL sign for D",
+      "imageUrl": "https://images.unsplash.com/photo-1725266588224-9efcc3d903dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZXR0ZXIlMjBEfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter D"
+    },
+    {
+      "id": "asl-e",
+      "description": "ASL sign for E",
+      "imageUrl": "https://images.unsplash.com/photo-1728494615152-04042819d5f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZXR0ZXIlMjBFfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter E"
+    },
+    {
+      "id": "asl-f",
+      "description": "ASL sign for F",
+      "imageUrl": "https://images.unsplash.com/photo-1618588590706-bac3c25b3d41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZXR0ZXIlMjBGfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter F"
+    },
+    {
+      "id": "asl-g",
+      "description": "ASL sign for G",
+      "imageUrl": "https://images.unsplash.com/photo-1594492098320-cd1117b58c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsZXR0ZXIlMjBHfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter G"
+    },
+    {
+      "id": "asl-h",
+      "description": "ASL sign for H",
+      "imageUrl": "https://images.unsplash.com/photo-1767553368164-d65c89b4d44e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZXR0ZXIlMjBIfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter H"
+    },
+    {
+      "id": "asl-i",
+      "description": "ASL sign for I",
+      "imageUrl": "https://images.unsplash.com/photo-1703571935218-11afd19518a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZXR0ZXIlMjBJfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter I"
+    },
+    {
+      "id": "asl-j",
+      "description": "ASL sign for J",
+      "imageUrl": "https://images.unsplash.com/photo-1517263869251-3d367cb6db21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZXR0ZXIlMjBKfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter J"
+    },
+    {
+      "id": "asl-k",
+      "description": "ASL sign for K",
+      "imageUrl": "https://images.unsplash.com/photo-1672268930999-885d6db8494a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZXR0ZXIlMjBLfGVufDB8fHx8MTc2OTQzNDQ4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter K"
+    },
+    {
+      "id": "asl-l",
+      "description": "ASL sign for L",
+      "imageUrl": "https://images.unsplash.com/photo-1650926888011-124cd4b28519?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsZXR0ZXIlMjBMfGVufDB8fHx8MTc2OTQxMzA3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter L"
+    },
+    {
+      "id": "asl-m",
+      "description": "ASL sign for M",
+      "imageUrl": "https://images.unsplash.com/photo-1600454576593-749a2c84a391?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsZXR0ZXIlMjBNfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter M"
+    },
+    {
+      "id": "asl-n",
+      "description": "ASL sign for N",
+      "imageUrl": "https://images.unsplash.com/photo-1703571913252-d477c178a23d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsZXR0ZXIlMjBOfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter N"
+    },
+    {
+      "id": "asl-o",
+      "description": "ASL sign for O",
+      "imageUrl": "https://images.unsplash.com/photo-1759283842562-4285f32789db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZXR0ZXIlMjBPfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter O"
+    },
+    {
+      "id": "asl-p",
+      "description": "ASL sign for P",
+      "imageUrl": "https://images.unsplash.com/photo-1519755886879-4e3381fe0cb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsZXR0ZXIlMjBQfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter P"
+    },
+    {
+      "id": "asl-q",
+      "description": "ASL sign for Q",
+      "imageUrl": "https://images.unsplash.com/photo-1711378113569-00ed2a1b6e3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsZXR0ZXIlMjBRfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter Q"
+    },
+    {
+      "id": "asl-r",
+      "description": "ASL sign for R",
+      "imageUrl": "https://images.unsplash.com/photo-1769259179196-644b80c73bfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsZXR0ZXIlMjBSfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter R"
+    },
+    {
+      "id": "asl-s",
+      "description": "ASL sign for S",
+      "imageUrl": "https://images.unsplash.com/photo-1613905383527-8994ba2f9896?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsZXR0ZXIlMjBTfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter S"
+    },
+    {
+      "id": "asl-t",
+      "description": "ASL sign for T",
+      "imageUrl": "https://images.unsplash.com/photo-1672268931121-8eefc7e92d50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsZXR0ZXIlMjBUfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter T"
+    },
+    {
+      "id": "asl-u",
+      "description": "ASL sign for U",
+      "imageUrl": "https://images.unsplash.com/photo-1642774674065-848b55d4c5c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsZXR0ZXIlMjBVfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter U"
+    },
+    {
+      "id": "asl-v",
+      "description": "ASL sign for V",
+      "imageUrl": "https://images.unsplash.com/photo-1616381773444-65ef3a81234c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsZXR0ZXIlMjBWfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter V"
+    },
+    {
+      "id": "asl-w",
+      "description": "ASL sign for W",
+      "imageUrl": "https://images.unsplash.com/photo-1721491702245-76dd19442841?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZXR0ZXIlMjBXfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter W"
+    },
+    {
+      "id": "asl-x",
+      "description": "ASL sign for X",
+      "imageUrl": "https://images.unsplash.com/photo-1690278504715-b66b68d78ead?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGV0dGVyJTIwWHxlbnwwfHx8fDE3Njk0Mzc4MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter X"
+    },
+    {
+      "id": "asl-y",
+      "description": "ASL sign for Y",
+      "imageUrl": "https://images.unsplash.com/photo-1703571896424-630ae37452c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZXR0ZXIlMjBZfGVufDB8fHx8MTc2OTQzNzgwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter Y"
+    },
+    {
+      "id": "asl-z",
+      "description": "ASL sign for Z",
+      "imageUrl": "https://images.unsplash.com/photo-1765233172467-58c4f8474825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsZXR0ZXIlMjBafGVufDB8fHx8MTc2OTQzNzgwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "letter Z"
+    }
+  ]
+}

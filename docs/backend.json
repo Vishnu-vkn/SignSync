@@ -1,0 +1,197 @@
+{
+  "entities": {
+    "UserProfile": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "UserProfile",
+      "type": "object",
+      "description": "Stores information about a user, including their personal settings and sign language preferences for the SignLingua application.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the UserProfile entity."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "The user's public display name in the application."
+        },
+        "email": {
+          "type": "string",
+          "description": "The user's email address, used for identification (not authentication).",
+          "format": "email"
+        },
+        "preferredSignLanguage": {
+          "type": "string",
+          "description": "The user's preferred primary sign language (e.g., 'ISL' for Indian Sign Language, 'ASL' for American Sign Language).",
+          "format": "enum"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Timestamp indicating when the user profile was created.",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "Timestamp indicating when the user profile was last updated.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "displayName",
+        "email",
+        "preferredSignLanguage",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Sign": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Sign",
+      "type": "object",
+      "description": "Represents a single sign for an alphabet character in a specific sign language, including a reference to its visual representation (image). The app requires 26 images for each alphabet for conversion.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the Sign entity."
+        },
+        "signLanguage": {
+          "type": "string",
+          "description": "The sign language to which this sign belongs (e.g., 'ISL', 'ASL').",
+          "format": "enum"
+        },
+        "character": {
+          "type": "string",
+          "description": "The alphabet character (e.g., 'A', 'B') that this sign represents, supporting 'A' through 'Z'."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "The URL to the image file that visually represents this sign.",
+          "format": "uri"
+        },
+        "description": {
+          "type": "string",
+          "description": "A textual description of the sign, explaining its meaning or the hand shape."
+        }
+      },
+      "required": [
+        "id",
+        "signLanguage",
+        "character",
+        "imageUrl",
+        "description"
+      ]
+    },
+    "CallSession": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "CallSession",
+      "type": "object",
+      "description": "Records details of a video call session, including participants, timestamps, and the specific language conversion settings applied during that call.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the CallSession entity."
+        },
+        "callerId": {
+          "type": "string",
+          "description": "Reference to the UserProfile of the user who initiated the call. (Relationship: UserProfile 1:N CallSession)"
+        },
+        "receiverId": {
+          "type": "string",
+          "description": "Reference to the UserProfile of the user who received the call. (Relationship: UserProfile 1:N CallSession)"
+        },
+        "startTime": {
+          "type": "string",
+          "description": "Timestamp indicating when the call session began.",
+          "format": "date-time"
+        },
+        "endTime": {
+          "type": "string",
+          "description": "Timestamp indicating when the call session ended. This field can be null if the call is still ongoing.",
+          "format": "date-time"
+        },
+        "callerInitialSignLanguage": {
+          "type": "string",
+          "description": "The preferred sign language of the caller as recorded at the start of the call (e.g., 'ISL', 'ASL').",
+          "format": "enum"
+        },
+        "receiverInitialSignLanguage": {
+          "type": "string",
+          "description": "The preferred sign language of the receiver as recorded at the start of the call (e.g., 'ISL', 'ASL').",
+          "format": "enum"
+        },
+        "conversionOptionChosen": {
+          "type": "string",
+          "description": "The specific conversion mode selected or determined for this call ('None' if languages are the same or conversion is disabled, 'Text' for text-based conversion, 'Signs' for sign-to-sign image conversion).",
+          "format": "enum"
+        },
+        "conversionTargetTextLanguage": {
+          "type": "string",
+          "description": "The target language code (e.g., 'en-US', 'es-ES') for text conversion if 'Text' conversion option is chosen. This specifies the desired output language for transcripts.",
+          "format": "pattern"
+        }
+      },
+      "required": [
+        "id",
+        "callerId",
+        "receiverId",
+        "startTime",
+        "callerInitialSignLanguage",
+        "receiverInitialSignLanguage",
+        "conversionOptionChosen"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/userProfiles/{userId}",
+        "definition": {
+          "entityName": "UserProfile",
+          "schema": {
+            "$ref": "#/backend/entities/UserProfile"
+          },
+          "description": "Stores individual user profiles. The document ID (`userId`) must match the Firebase Authentication UID. Access is restricted to the owning user only. Achieves authorization independence through path-based ownership."
+        }
+      },
+      {
+        "path": "/signs/{signId}",
+        "definition": {
+          "entityName": "Sign",
+          "schema": {
+            "$ref": "#/backend/entities/Sign"
+          },
+          "description": "Contains global, read-only data for sign language alphabet images. Publicly accessible for all users to facilitate sign-to-sign conversion. Achieves authorization independence as it's public data with no dependencies.",
+          "params": [
+            {
+              "name": "signId",
+              "description": "Unique identifier for a specific sign, e.g., 'ISL_A' or an auto-generated ID."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/callSessions/{callSessionId}",
+        "definition": {
+          "entityName": "CallSession",
+          "schema": {
+            "$ref": "#/backend/entities/CallSession"
+          },
+          "description": "Records details of video call sessions. Includes denormalized 'callerId' and 'receiverId' fields for authorization independence, allowing participants to access their call records directly without `get()` operations in security rules. Supports secure list operations for participants.",
+          "params": [
+            {
+              "name": "callSessionId",
+              "description": "Unique identifier for a specific call session."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The Firestore structure for SignLingua is designed with a strong emphasis on Authorization Independence, Structural Segregation, and clear Access Modeling to ensure security, scalability, and debuggability. \n\n1.  **User Profiles (`/userProfiles/{userId}`):** User profiles are stored in a top-level collection, with each document ID matching the Firebase Authentication `uid`. This implements path-based ownership, making security rules straightforward: a user can only read or write their own profile (`request.auth.uid == userId`). This structure inherently supports Authorization Independence as no `get()` calls to other documents are needed for profile access. QAPs (Query As Permission) are fully supported because any list query on `/userProfiles` implicitly restricted by rules to only return the requesting user's own profile (if such a query were allowed, which it typically isn't for other users' profiles). For a user to retrieve their own profile, a `get` on `/userProfiles/request.auth.uid` is used.\n\n2.  **Signs (`/signs/{signId}`):** Sign language alphabet images are stored in a global, top-level collection. These documents are public and read-only for all authenticated (or potentially unauthenticated) users. This provides a homogeneous security posture: all `Sign` documents have the same access requirements. Authorization Independence is naturally achieved as there are no dependencies. QAPs are supported as any `list` operation (e.g., retrieving all signs for 'ISL') is inherently permissible because the data is public read-only.\n\n3.  **Call Sessions (`/callSessions/{callSessionId}`):** Call sessions are stored in a top-level collection. Crucially, the `callerId` and `receiverId` are denormalized and stored directly within each `CallSession` document. This is a critical implementation of **Authorization Independence**: security rules for `CallSession` documents can directly check if `request.auth.uid` matches either `resource.data.callerId` or `resource.data.receiverId` without performing `get()` operations on `UserProfile` documents. This allows for atomic operations (e.g., creating a call session) and prevents complex, error-prone rule dependencies. This structure also supports QAPs effectively: a user can query for all call sessions where they were either the caller or the receiver using a `where` clause on `callerId` or `receiverId`. The security rules, which check these same fields, will ensure that only authorized `CallSession` documents are returned, thus preventing rule filtering and maintaining security."
+  }
+}
