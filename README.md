@@ -185,12 +185,25 @@ cd signsync
 # 2. Install dependencies
 npm install
 
-# 3. Add your environment variables
-cp .env.example .env.local   # then fill in your Firebase / Genkit keys
-
-# 4. Start the development server
+# 3. Start the development server
 npm run dev
 ```
+
+### Environment variables
+
+Before you run the app, create a file named `.env.local` in the project root and add your Firebase config (Firebase Console → Project settings → Your apps) and your Gemini API key for Genkit:
+
+```env
+NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=your_project.appspot.com
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+> ⚠️ Never commit `.env.local`. It's listed in `.gitignore` by default.
 
 Open **[http://localhost:3000](http://localhost:3000)** and allow camera access when the browser asks.
 
@@ -225,7 +238,7 @@ signsync/
 <div align="center">
 
 Built at **St. Thomas College of Engineering and Technology, Mattannur**<br/>
-Department of Computer Science & Engineering · Academic Year 2022–26
+Department of Computer Science & Engineering · Academic Year 2025–26
 
 | Member | Contribution |
 |---|---|
@@ -234,7 +247,7 @@ Department of Computer Science & Engineering · Academic Year 2022–26
 | **Sayanth S** | Feature detection & extraction · Admin management |
 | **Vishnu Vinodan** | Sign recognition models · Database & model management |
 
-**Guided by:** Mr. Jithin S, Assistant Professor, Dept. of C
+**Guided by:** Mr. Jithin S, Assistant Professor, Dept. of CSE
 
 </div>
 
